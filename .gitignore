@@ -1,0 +1,89 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+include/
+lib/
+lib64/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Frontend / Node.js & React
+# ==========================================
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+frontend/build/
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================
+# Application Runtime Data & Uploads
+# ==========================================
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/uploads/**/evidence/
+backend/data/uploads/**/*.mp4
+backend/data/uploads/**/*.avi
+backend/data/uploads/**/*.mov
+backend/data/uploads/**/*.jpg
+backend/data/uploads/**/*.jpeg
+backend/data/uploads/**/*.png
+backend/data/uploads/**/*.json
+
+# Temporary / Scratch scripts
+scratch/
+scratch_diag.py
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# ==========================================
+# Operating System & IDE Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.swp
+*.swo
+*~
