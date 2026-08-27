@@ -1,5 +1,5 @@
 # DeepGuard — Real-Time Deepfake Detection Platform (Phase 1 MVP)
-### SIH 2026 Project: USICT028
+
 
 DeepGuard is a technically credible, scientifically grounded, and explainable multi-modal AI platform for video manipulation risk assessment and forensics.
 
